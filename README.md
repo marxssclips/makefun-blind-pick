@@ -8,4 +8,12 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-run-by-nobody-blind-pic
 
 Writes the returned runbynobody passage to /output/entry.txt.
 
+## How to run
+
+```bash
+python3 main.py
+```
+
+This creates `/output` if it does not already exist and writes the UTF-8 entry text to `/output/entry.txt`. To write to a different path from Python (for example, when testing), call `main.main("/path/to/entry.txt")`.
+
 [Blind Pick bounty on make.fun](https://make.fun/bounty/u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d)
